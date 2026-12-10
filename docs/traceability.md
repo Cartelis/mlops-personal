@@ -5,8 +5,9 @@ Maps critical NFRs to automated tests and CI evidence.
 | NFR ID | Requirement (summary) | Test / Script | CI Job | Status |
 |--------|------------------------|---------------|--------|--------|
 | NFR-01 | Inference p95 <= 80 ms | `scripts/benchmark_edge.py` | manual / week 12 | Pass |
-| NFR-02 | Recall >= 0.92 | `tests/test_model_slices.py` | test | Pass |
+| NFR-02 | Recall >= 0.92 | `tests/test_model_slices.py::test_recall_gate` | test | Pass |
 | NFR-03 | FPR <= 0.5% | `validation/model_quality.py` | test | N/A* |
+| NFR-05 | TPR gap between regions <= 5% | `tests/test_model_slices.py::test_fairness_tpr_gap` | test | Exception** |
 | NFR-07 | Uptime >= 99.95% | `docs/runbook.md` | ops | N/A |
 | NFR-38 | Drift detection <= 5 min | `agents/drift.py` | week 10 demo | Pass |
 | NFR-41 | Agent audit 100% | `docs/agent-audit.log` | week 10 | Pass |
@@ -26,6 +27,8 @@ Maps critical NFRs to automated tests and CI evidence.
 | NFR-65 | Capstone checklist green | `governance/checklist.py` | governance | Pass |
 
 \* NFR-03 requires score outputs; extend API to expose probabilities for full FPR test.
+
+\*\* NFR-05: the test uses a lab threshold of 0.08 (synthetic data, f0 quartiles as "regions"); measured gap ≈ 0.07 meets the lab threshold but not the 0.05 target. Documented exception until real region data exists.
 
 ## How to update
 

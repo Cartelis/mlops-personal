@@ -23,7 +23,11 @@ def expectations() -> list:
         E.ExpectTableColumnsToMatchSet(column_set=FEATURES + ["target"]),
 
         # TODO 2. target is never empty
+        E.ExpectColumnValuesToNotBeNull(column="target"),
         # TODO 3. target is only 0 or 1
+        E.ExpectColumnValuesToBeInSet(column="target", value_set=[0, 1]),
         # TODO 4. every feature f0..f9 is between -10 and 10   (hint: a for loop, or a list comprehension + "*")
+        *[E.ExpectColumnValuesToBeBetween(column=f"f{i}", min_value=-10, max_value=10) for i in range(10)],
         # TODO 5. at least 100 rows
+        E.ExpectTableRowCountToBeBetween(min_value=100),
     ]

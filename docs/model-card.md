@@ -6,7 +6,7 @@
 - **Version:** 1.0.0
 - **Owner:** mlops-team
 - **Architecture:** scikit-learn RandomForest (tabular)
-- **Generated:** 2026-10-10 10:09 UTC
+- **Generated:** 2026-12-06 21:34 UTC
 
 ## Intended Use
 
@@ -24,8 +24,8 @@
 
 | Metric | Value | Target (NFR) |
 |--------|-------|--------------|
-| Accuracy | 0.925 | >= 0.95 (NFR-60) |
-| F1 | 0.9250093752343809 | — |
+| Accuracy | N/A | >= 0.95 (NFR-60) |
+| F1 | N/A | — |
 | Recall | see slice tests | >= 0.92 (NFR-02) |
 
 ## Training Data

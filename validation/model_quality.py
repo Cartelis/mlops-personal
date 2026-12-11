@@ -58,11 +58,13 @@ def evaluate_model_quality(
     features = [c for c in df.columns if c.startswith("f")]
     preds = model.predict(df[features])
     overall_acc = float(accuracy_score(df["target"], preds))
+    overall_recall = float(recall_score(df["target"], preds, zero_division=0))
     slices = slice_metrics(df, model)
     tpr_gap = fairness_tpr_gap(slices)
 
     return {
         "overall_accuracy": overall_acc,
+        "overall_recall": round(overall_recall, 4),
         "slices": slices,
         "tpr_gap": round(tpr_gap, 4),
         "slice_min_accuracy": round(min(s["accuracy"] for s in slices), 4),

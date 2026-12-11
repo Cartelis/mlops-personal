@@ -1,4 +1,4 @@
-great-expectations>=0.18
+great-expectations>=1.0,<2
 pytest>=8.0
 pandas>=2.0
 numpy>=1.24

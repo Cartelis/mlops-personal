@@ -21,15 +21,15 @@
   "capstone_checklist": {
     "path": "docs/capstone-checklist.md",
     "items_total": 12,
-    "items_green": 12,
-    "pass_rate": 1.0
+    "items_green": 11,
+    "pass_rate": 0.9167
   },
   "gates": {
     "model_card_sections": true,
     "required_sections_present": true,
     "eu_ai_act_documented": true,
     "traceability_coverage": true,
-    "capstone_checklist": true
+    "capstone_checklist": false
   },
-  "overall_pass": true
+  "overall_pass": false
 }

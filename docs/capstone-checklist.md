@@ -1,11 +1,11 @@
 # Capstone Readiness Checklist — Week 16
 
-**Critical items:** 12/12 green
+**Critical items:** 11/12 green
 
 | Item | Path | Status |
 |------|------|--------|
 | Trained model artefact | `models/model.pkl` | green |
-| Evaluation metrics | `metrics.json` | green |
+| Evaluation metrics | `metrics.json` | red |
 | Living requirements | `docs/requirements.md` | green |
 | NFR traceability | `docs/traceability.md` | green |
 | Model card | `docs/model-card.md` | green |
